@@ -195,6 +195,7 @@ Patterns that mark LLM-Deutsch beyond vocabulary:
   - "festhalten" / "halten fest" for writing something down: "Beobachter halten fest, was sie sehen" → "Beobachter notieren, was sie sehen"
   Allowed (principal, same day): "sich an X halten" in its literal sense ("Figuren halten sich an die Fakten des Szenarios") and "erhalten" for receive ("Jedes Team erhält Mails").
   The English source of the calque ("whether it holds", "holds up under pressure") and its French one ("le voir tenir") are just as vague: name the concrete test instead.
+- **Principal ban, December 2026: the dramatic "mit oder ohne X" tail** (same factsheet, "AI Slop!"). "Eine Journalistin stellt vier Fragen und publiziert um 11:00 Uhr, mit oder ohne Stellungnahme." The tail adds a threat for effect. Say plainly what happens: "Eine Journalistin schickt dem Team vier Fragen und kündigt ihren Artikel für 11:00 Uhr an." The same holds for "with or without a statement", "avec ou sans prise de position", "ob Sie wollen oder nicht", and for an echoing "…, und dort werden sie übergeben" after "Dort entstehen …".
 - Legitimate German punctuation differs: „deutsche Anführungszeichen" or «Guillemets» (CH) are correct, and the Halbgeviertstrich (–) is a normal German dash. Judge frequency, not existence.
 
 ## PERSONALITY AND SOUL
