@@ -190,12 +190,10 @@ Patterns that mark LLM-Deutsch beyond vocabulary:
   - **Internal or English tool names in public German copy**: "Wayfinder" → "«Orientierung & Klärung»". Name the thing by what it does for the reader.
   - **Quoted internal ritual language on a sales page**: the facilitator boundary sentence ("Das hier ist keine Therapie …") belongs in the session, not on the landing page.
   - **Explaining one topic in two places**: if a section explains what a later session teaches (voice, memory, skills), move it into that session row and mention it once.
-- **Principal ban, December 2026: no "halten", in any form** (ERIS factsheet, rejected as "horrible slop"; the principal never wants to read it again). Never write the verb family in German prose: "ob/wenn … hält", "ob der Plan hält", "halten fest", "festhalten", "halten sich an", "einhalten", "standhalten", "aushalten", "durchhalten", "bleiben erhalten", and "erhalten" for receive. Say the concrete action instead:
-  - "Nur wenige haben erlebt, ob er hält, wenn …" → "Nur wenige haben ihn je angewendet, während …"
-  - "Beobachter halten fest, was sie sehen" → "Beobachter notieren, was sie sehen"
-  - "Figuren halten sich an die Fakten des Szenarios" → "Figuren antworten nur mit den Fakten des Szenarios"
-  - "Teams und Mitglieder bleiben erhalten" → "Teams und Mitglieder bleiben bestehen"
-  - "Jedes Team erhält Mails" → "Jedes Team bekommt Mails"
+- **Principal ban, December 2026: "halten" as a vague verb** (ERIS factsheet, rejected as "horrible slop"; the principal never wants to read it again). Never write:
+  - "ob/wenn … hält", "ob der Plan hält", "standhalten", "durchhalten", "aushalten" for a plan, process or system under stress: "Nur wenige haben erlebt, ob er hält, wenn …" → "Nur wenige haben ihn je angewendet, während …"
+  - "festhalten" / "halten fest" for writing something down: "Beobachter halten fest, was sie sehen" → "Beobachter notieren, was sie sehen"
+  Allowed (principal, same day): "sich an X halten" in its literal sense ("Figuren halten sich an die Fakten des Szenarios") and "erhalten" for receive ("Jedes Team erhält Mails").
   The English source of the calque ("whether it holds", "holds up under pressure") and its French one ("le voir tenir") are just as vague: name the concrete test instead.
 - Legitimate German punctuation differs: „deutsche Anführungszeichen" or «Guillemets» (CH) are correct, and the Halbgeviertstrich (–) is a normal German dash. Judge frequency, not existence.
 
