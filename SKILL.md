@@ -41,6 +41,10 @@ When given text to humanize:
 
 This skill covers **German and English**. All patterns below apply to both languages — LLM-Deutsch has the same statistical fingerprint as LLM English, just with different vocabulary. Use the EN word table for English text, the DE word table for German text, and the German-specific tells section for German prose. Keep the text's original language; never translate while humanizing.
 
+## THE PRINCIPAL'S TASTE
+
+When `profile/taste/writing.md` exists in the Soma home (`SOMA_HOME`, by default `~/.soma`), read it before you edit. Its rules, dash limits and accepted and rejected sentences win over the defaults in this file. Without it, this file is enough.
+
 ## SEVERITY TRIAGE
 
 Work highest severity first. If time or edit budget is limited, stop after P1.
@@ -669,7 +673,7 @@ Calibrate strictness to the document type (auto-detect from content):
 - **technical docs/README**: clarity over voice; lists are fine (skip excessive-bullets rule); `robust`, `comprehensive`, `seamless`, `ecosystem`, `leverage`, `streamline` can carry technical meaning — still flag `delve`, `tapestry`, `testament to`, `game-changer`.
 - **business report / customer deliverable (DE: Bericht, Konzept, Szenario, Offerte)**: sober register expected; extra strict on promotional language, significance inflation, self-congratulatory narration (#26–31), and didactic pointers; first-person opinions sparingly; structure (headings, numbered questions) is legitimate.
 - **email / short note**: catch only P0 + worst P1; brevity beats polish.
-- **course / landing / offer copy (DE)**: the principal writes these as a letter to one reader. First person, du-form, Swiss spelling (ss, «»). Concrete deliverables before any metaphor; define a course metaphor (Nebel, Karte) through the reader's pain before using it. All rules at full strength, plus the "Principal corrections, September 2026" list in GERMAN-SPECIFIC TELLS. Structure tells count as much as words: no icon grids, no symmetric card triplets, no bad/good split, no "Bereit …?" CTA band, no slogan headings built on antithesis. Reference: `~/work/ai-consulting/supertag-course/courses/c-005-deine-persoenliche-ki/landing/index.html` (v3.4, principal-edited).
+- **course / landing / offer copy (DE)**: the principal writes these as a letter to one reader. First person, du-form, Swiss spelling (ss, «»). Concrete deliverables before any metaphor; define a course metaphor (Nebel, Karte) through the reader's pain before using it. All rules at full strength, plus the "Principal corrections, September 2026" list in GERMAN-SPECIFIC TELLS. Structure tells count as much as words: no icon grids, no symmetric card triplets, no bad/good split, no "Bereit …?" CTA band, no slogan headings built on antithesis.
 - **linkedin/social**: fragments and one hook question OK; bold hooks OK; lists OK.
 
 ## SELF-REFERENCE ESCAPE HATCH
