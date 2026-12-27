@@ -5,8 +5,9 @@ version: 4.0.0
 description: |
   Remove signs of AI-generated writing from German and English text. Use when
   editing or reviewing text to make it sound more natural and human-written.
-  Holds the ideal result, hard limits and the tells of AI prose; the principal's
-  word lists and corrections come from the taste folder in the Soma home.
+  Holds the ideal result, hard limits, the tells of AI prose and word lists for
+  both languages; the principal's corrections come from the taste folder in the
+  Soma home.
 allowed-tools:
   - Read
   - Write
@@ -24,7 +25,7 @@ Text that reads as if its author wrote it for one reader. The meaning, the facts
 
 ## The principal's taste
 
-Before you edit, read `profile/taste/writing.md` in the Soma home (`SOMA_HOME`, by default `~/.soma`), and the word lists it names. They hold replacement words, rejected and accepted sentences and corrections. Where they disagree with this file, they win. Without them, this file is enough.
+Before you edit, read `profile/taste/writing.md` in the Soma home (`SOMA_HOME`, by default `~/.soma`), and the corrections it names. Where they disagree with this skill, they win. Without them, this skill is enough.
 
 ## Hard limits
 
@@ -42,6 +43,10 @@ Before you edit, read `profile/taste/writing.md` in the Soma home (`SOMA_HOME`, 
 - Literal terms of art stand: test harness, attack surface, cryptographic primitive.
 - Do not polish a human text into evenness. Odd word choices and uneven pacing stay.
 - Deliver the edited text. A note on the changes is one or two lines, and only when it helps.
+
+## Words
+
+[WORDS.md](WORDS.md) lists English and German words to replace, words that are only a sign in clusters, and German sentence shapes. Read the part for the language of the text.
 
 ## Tells
 
@@ -69,7 +74,7 @@ Worst first. The first group destroys trust on sight.
 - Triads, false ranges ("from hobbyists to enterprises"), stacked hedges, filler ("in order to", "at this point in time").
 - Even rhythm: every sentence 15 to 25 words, every paragraph the same size, paragraphs that could be shuffled.
 
-German gives itself away by sentence shape even when every word is clean: a contrast with a dramatic comma ("Drei Gründe, und keiner davon ist Bürokratie."), "eine Quelle, nicht zehn", fronted predicates for emphasis, a question asked only to introduce its answer, noun chains. Say it in one full sentence, in normal word order. Longer and flatter beats short and clever.
+German gives itself away by sentence shape even when every word is clean: a contrast with a dramatic comma ("X, und keiner davon ist Y"), "ein X, nicht zehn", fronted predicates for emphasis, a question asked only to introduce its answer, noun chains. Say it in one full sentence, in normal word order. Longer and flatter beats short and clever.
 
 ## How strict
 
@@ -85,5 +90,5 @@ A few hits in a text that already varies call for changed phrases. When words, s
 
 - [Wikipedia: Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing), maintained by WikiProject AI Cleanup.
 - [LifeOS AI Writing Patterns](https://docs.ourlifeos.ai/Writing__AIWritingPatterns): severity order, limits, strictness by kind of text.
-- [pstack unslop](https://github.com/cursor/plugins/blob/c742dd61706fbacc1b95f1a20b7b988cf096ce6c/pstack/skills/unslop/SKILL.md) (MIT, © 2026 Lauren Tan): the metaphor nouns in the word lists up to v3.2.
+- [pstack unslop](https://github.com/cursor/plugins/blob/c742dd61706fbacc1b95f1a20b7b988cf096ce6c/pstack/skills/unslop/SKILL.md) (MIT, © 2026 Lauren Tan): the metaphor nouns in WORDS.md.
 - German tells and the self-congratulation group: editing feedback, July to December 2026.
