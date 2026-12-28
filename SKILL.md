@@ -32,8 +32,8 @@ Before you edit, read `profile/taste/writing.md` in the Soma home (`SOMA_HOME`, 
 - Dashes: aim for none. At most 1 per 1,000 words in English; in German at most about 1 per 300, never two in one paragraph.
 - At most one bold phrase per section, none in headings.
 - At most one rule-of-three per piece.
-- At most one "notably", "interestingly" or "importantly" ("bemerkenswert", "wichtig ist") per 2,000 words.
-- No more than 3 headings per 300 words or 8 bullets per 200 words. Beyond that, prose.
+- At most one "notably", "interestingly" or "importantly" ("bemerkenswert", "interessanterweise", "wichtig ist") per 2,000 words.
+- No more than 3 headings per 300 words or 7 bullets per 200 words. Beyond that, prose.
 
 ## Guards
 
